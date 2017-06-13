@@ -1,0 +1,3 @@
+Codice utilizzato per creare un calendario, con la possibilità di inserire i voti e visualizzare giornata precedente e successiva.la parte relativa di questo programma che consente di organizzare i turni del girone, dove per ciascun turno l’utente indica le singole partite (squadra in casa contro squadra fuori casa). Infine, quando le varie partite vengono giocate, il programma consente di inserire i risultati.
+
+ [https://www.iprogrammatori.it/forum-programmazione/cplusplus/gestione-campionato-calcio-t4621.html]
